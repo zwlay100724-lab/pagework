@@ -16,6 +16,7 @@
 
 ## 论文示意图
 
-- [第3.2节：分歧驱动的人机交互与偏好聚合（PNG）](figures/section32_process.png)
+- [第3.2节：分歧驱动的人机交互与偏好聚合，环形布局（PNG）](figures/section32_process_ring.png)
+- [第3.2节：原横向布局（PNG）](figures/section32_process_linear.png)
 - [第3.2节示意图对应步骤与反馈条件](figures/section32_process_notes.md)
 - [图4：有效单边改进关系（PNG）](figures/figure4_redrawn.png)

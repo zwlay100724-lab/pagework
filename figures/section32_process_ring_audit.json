@@ -1,0 +1,127 @@
+{
+  "canvas": [
+    2400,
+    1800
+  ],
+  "scale": 1,
+  "source": "section32_process_linear.png",
+  "source_sha256": "912cd654d12beefaa47acdd9a520fa9514c5315ce6f5675edf41f8bd103dd460",
+  "groups": [
+    {
+      "id": "input",
+      "source_rectangle": [
+        16,
+        22,
+        318,
+        592
+      ],
+      "destination": [
+        65,
+        600
+      ],
+      "protected_pixels": 188256,
+      "changed_protected_pixels": 0
+    },
+    {
+      "id": "diagnosis",
+      "source_rectangle": [
+        334,
+        22,
+        464,
+        592
+      ],
+      "destination": [
+        760,
+        120
+      ],
+      "protected_pixels": 274688,
+      "changed_protected_pixels": 0
+    },
+    {
+      "id": "review",
+      "source_rectangle": [
+        805,
+        22,
+        558,
+        592
+      ],
+      "destination": [
+        700,
+        990
+      ],
+      "protected_pixels": 329364,
+      "changed_protected_pixels": 0
+    },
+    {
+      "id": "weights",
+      "source_rectangle": [
+        1370,
+        22,
+        338,
+        592
+      ],
+      "destination": [
+        1585,
+        600
+      ],
+      "protected_pixels": 200096,
+      "changed_protected_pixels": 0
+    },
+    {
+      "id": "output",
+      "source_rectangle": [
+        1710,
+        22,
+        335,
+        592
+      ],
+      "destination": [
+        1995,
+        600
+      ],
+      "protected_pixels": 198320,
+      "changed_protected_pixels": 0
+    }
+  ],
+  "labels": [
+    {
+      "id": "continue",
+      "source_rectangle": [
+        774,
+        633,
+        123,
+        28
+      ],
+      "destination": [
+        462,
+        979
+      ],
+      "protected_pixels": 3444,
+      "changed_protected_pixels": 0
+    },
+    {
+      "id": "revise",
+      "source_rectangle": [
+        641,
+        711,
+        129,
+        29
+      ],
+      "destination": [
+        306,
+        1461
+      ],
+      "protected_pixels": 3741,
+      "changed_protected_pixels": 0
+    }
+  ],
+  "changed_only": "peripheral connectors; obsolete review input port",
+  "removed_port_in_review": {
+    "left": 0,
+    "top": 378,
+    "width": 36,
+    "height": 27
+  },
+  "total_protected_pixels": 1197909,
+  "verdict": "PASS"
+}
